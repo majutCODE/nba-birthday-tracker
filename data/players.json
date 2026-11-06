@@ -98,48 +98,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
 },
 {
-"id": "4702602",
-"name": "CJ Huntley",
-"dob": "2002-01-06",
-"month": 1,
-"day": 6,
-"year": 2002,
-"teams": [
-"Phoenix Suns"
-],
-"position": "F",
-"jersey": "21",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702602.png"
-},
-{
-"id": "4431828",
-"name": "KJ Martin",
-"dob": "2001-01-06",
-"month": 1,
-"day": 6,
-"year": 2001,
-"teams": [
-"Minnesota Timberwolves"
-],
-"position": "F",
-"jersey": "99",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431828.png"
-},
-{
-"id": "2578239",
-"name": "Pat Connaughton",
-"dob": "1993-01-06",
-"month": 1,
-"day": 6,
-"year": 1993,
-"teams": [
-"Charlotte Hornets"
-],
-"position": "G",
-"jersey": "21",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2578239.png"
-},
-{
 "id": "5214637",
 "name": "Noah Penda",
 "dob": "2005-01-07",
@@ -192,8 +150,8 @@
 "Cleveland Cavaliers"
 ],
 "position": "C",
-"jersey": "39",
-"headshot": ""
+"jersey": "88",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106261.png"
 },
 {
 "id": "4702177",
@@ -210,6 +168,20 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702177.png"
 },
 {
+"id": "4065673",
+"name": "Tony Bradley",
+"dob": "1998-01-08",
+"month": 1,
+"day": 8,
+"year": 1998,
+"teams": [
+"Utah Jazz"
+],
+"position": "C",
+"jersey": "13",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065673.png"
+},
+{
 "id": "4395626",
 "name": "Tre Jones",
 "dob": "2000-01-08",
@@ -222,20 +194,6 @@
 "position": "G",
 "jersey": "30",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png"
-},
-{
-"id": "4433623",
-"name": "Caleb Houstan",
-"dob": "2003-01-09",
-"month": 1,
-"day": 9,
-"year": 2003,
-"teams": [
-"New Orleans Pelicans"
-],
-"position": "F",
-"jersey": "33",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433623.png"
 },
 {
 "id": "4431690",
@@ -278,48 +236,6 @@
 "position": "F",
 "jersey": "34",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png"
-},
-{
-"id": "5107264",
-"name": "Marquel Sutton",
-"dob": "2003-01-11",
-"month": 1,
-"day": 11,
-"year": 2003,
-"teams": [
-"Chicago Bulls"
-],
-"position": "F",
-"jersey": "0",
-"headshot": ""
-},
-{
-"id": "4997530",
-"name": "Khalifa Diop",
-"dob": "2002-01-15",
-"month": 1,
-"day": 15,
-"year": 2002,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "C",
-"jersey": "18",
-"headshot": ""
-},
-{
-"id": "4683857",
-"name": "Kobe Johnson",
-"dob": "2003-01-15",
-"month": 1,
-"day": 15,
-"year": 2003,
-"teams": [
-"Atlanta Hawks"
-],
-"position": "G",
-"jersey": "12",
-"headshot": ""
 },
 {
 "id": "4395712",
@@ -532,20 +448,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png"
 },
 {
-"id": "4696317",
-"name": "Miles Kelly",
-"dob": "2003-01-26",
-"month": 1,
-"day": 26,
-"year": 2003,
-"teams": [
-"Golden State Warriors"
-],
-"position": "G",
-"jersey": "26",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4696317.png"
-},
-{
 "id": "4702745",
 "name": "Amari Williams",
 "dob": "2002-01-28",
@@ -558,20 +460,6 @@
 "position": "F",
 "jersey": "77",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702745.png"
-},
-{
-"id": "5109790",
-"name": "Christoph Tilly",
-"dob": "2003-01-28",
-"month": 1,
-"day": 28,
-"year": 2003,
-"teams": [
-"Oklahoma City Thunder"
-],
-"position": "C",
-"jersey": "33",
-"headshot": ""
 },
 {
 "id": "4066354",
@@ -655,7 +543,7 @@
 ],
 "position": "F",
 "jersey": "19",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105555.png"
 },
 {
 "id": "3934673",
@@ -670,62 +558,6 @@
 "position": "G",
 "jersey": "0",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png"
-},
-{
-"id": "5142621",
-"name": "Chris Cenac Jr.",
-"dob": "2007-02-01",
-"month": 2,
-"day": 1,
-"year": 2007,
-"teams": [
-"Boston Celtics"
-],
-"position": "F",
-"jersey": "12",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5142621.png"
-},
-{
-"id": "3914285",
-"name": "Drew Eubanks",
-"dob": "1997-02-01",
-"month": 2,
-"day": 1,
-"year": 1997,
-"teams": [
-"New York Knicks"
-],
-"position": "F",
-"jersey": "19",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3914285.png"
-},
-{
-"id": "5116468",
-"name": "Andrew Holifield",
-"dob": "2004-02-02",
-"month": 2,
-"day": 2,
-"year": 2004,
-"teams": [
-"Oklahoma City Thunder"
-],
-"position": "F",
-"jersey": "17",
-"headshot": ""
-},
-{
-"id": "4702049",
-"name": "Duke Miles",
-"dob": "2002-02-03",
-"month": 2,
-"day": 3,
-"year": 2002,
-"teams": [
-"Philadelphia 76ers"
-],
-"position": "G",
-"jersey": "31",
-"headshot": ""
 },
 {
 "id": "4397449",
@@ -753,7 +585,7 @@
 ],
 "position": "G",
 "jersey": "29",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png"
 },
 {
 "id": "5254165",
@@ -809,7 +641,7 @@
 ],
 "position": "F",
 "jersey": "8",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png"
 },
 {
 "id": "4066262",
@@ -878,7 +710,7 @@
 "Miami Heat"
 ],
 "position": "G",
-"jersey": "",
+"jersey": "11",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png"
 },
 {
@@ -908,20 +740,6 @@
 "position": "G",
 "jersey": "11",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png"
-},
-{
-"id": "4590360",
-"name": "Chucky Hepburn",
-"dob": "2003-02-09",
-"month": 2,
-"day": 9,
-"year": 2003,
-"teams": [
-"Toronto Raptors"
-],
-"position": "G",
-"jersey": "24",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4590360.png"
 },
 {
 "id": "4437244",
@@ -1092,20 +910,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png"
 },
 {
-"id": "3999",
-"name": "James Johnson",
-"dob": "1987-02-20",
-"month": 2,
-"day": 20,
-"year": 1987,
-"teams": [
-"Indiana Pacers"
-],
-"position": "F",
-"jersey": "16",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3999.png"
-},
-{
 "id": "4683778",
 "name": "Jared McCain",
 "dob": "2004-02-20",
@@ -1120,20 +924,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
 },
 {
-"id": "4704043",
-"name": "Steve Settle III",
-"dob": "2001-02-20",
-"month": 2,
-"day": 20,
-"year": 2001,
-"teams": [
-"Washington Wizards"
-],
-"position": "F",
-"jersey": "14",
-"headshot": ""
-},
-{
 "id": "4701225",
 "name": "PJ Hall",
 "dob": "2002-02-21",
@@ -1146,34 +936,6 @@
 "position": "C",
 "jersey": "16",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701225.png"
-},
-{
-"id": "4683933",
-"name": "Tamar Bates",
-"dob": "2003-02-21",
-"month": 2,
-"day": 21,
-"year": 2003,
-"teams": [
-"Utah Jazz"
-],
-"position": "G",
-"jersey": "0",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683933.png"
-},
-{
-"id": "2583639",
-"name": "Elfrid Payton",
-"dob": "1994-02-22",
-"month": 2,
-"day": 22,
-"year": 1994,
-"teams": [
-"Sacramento Kings"
-],
-"position": "G",
-"jersey": "3",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2583639.png"
 },
 {
 "id": "4431684",
@@ -1274,6 +1036,20 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png"
 },
 {
+"id": "4683730",
+"name": "Jaden Akins",
+"dob": "2003-02-25",
+"month": 2,
+"day": 25,
+"year": 2003,
+"teams": [
+"New York Knicks"
+],
+"position": "G",
+"jersey": "14",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683730.png"
+},
+{
 "id": "4697268",
 "name": "Kam Jones",
 "dob": "2002-02-25",
@@ -1314,20 +1090,6 @@
 "position": "G",
 "jersey": "9",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png"
-},
-{
-"id": "4703421",
-"name": "Taelon Peter",
-"dob": "2002-02-27",
-"month": 2,
-"day": 27,
-"year": 2002,
-"teams": [
-"San Antonio Spurs"
-],
-"position": "G",
-"jersey": "8",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703421.png"
 },
 {
 "id": "2991350",
@@ -1383,21 +1145,7 @@
 ],
 "position": "F",
 "jersey": "47",
-"headshot": ""
-},
-{
-"id": "5107258",
-"name": "William Kyle III",
-"dob": "2004-03-01",
-"month": 3,
-"day": 1,
-"year": 2004,
-"teams": [
-"Los Angeles Lakers"
-],
-"position": "F",
-"jersey": "45",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433599.png"
 },
 {
 "id": "4684208",
@@ -1470,20 +1218,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175643.png"
 },
 {
-"id": "4398356",
-"name": "Gabe McGlothan",
-"dob": "1999-03-03",
-"month": 3,
-"day": 3,
-"year": 1999,
-"teams": [
-"Boston Celtics"
-],
-"position": "F",
-"jersey": "41",
-"headshot": ""
-},
-{
 "id": "4065648",
 "name": "Jayson Tatum",
 "dob": "1998-03-03",
@@ -1550,7 +1284,7 @@
 "Los Angeles Lakers"
 ],
 "position": "G",
-"jersey": "26",
+"jersey": "4",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907498.png"
 },
 {
@@ -1603,10 +1337,10 @@
 "day": 6,
 "year": 2003,
 "teams": [
-"Memphis Grizzlies"
+"Dallas Mavericks"
 ],
 "position": "G",
-"jersey": "4",
+"jersey": "1",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png"
 },
 {
@@ -1650,6 +1384,20 @@
 "position": "G",
 "jersey": "17",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107968.png"
+},
+{
+"id": "4433629",
+"name": "Ryan Nembhard",
+"dob": "2003-03-10",
+"month": 3,
+"day": 10,
+"year": 2003,
+"teams": [
+"Denver Nuggets"
+],
+"position": "G",
+"jersey": "9",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png"
 },
 {
 "id": "3064440",
@@ -1785,7 +1533,7 @@
 "day": 15,
 "year": 2001,
 "teams": [
-"New York Knicks"
+"Toronto Raptors"
 ],
 "position": "G",
 "jersey": "9",
@@ -1887,7 +1635,7 @@
 ],
 "position": "F",
 "jersey": "16",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png"
 },
 {
 "id": "4017837",
@@ -2086,20 +1834,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png"
 },
 {
-"id": "4684443",
-"name": "Rafael Castro",
-"dob": "2003-03-30",
-"month": 3,
-"day": 30,
-"year": 2003,
-"teams": [
-"Houston Rockets"
-],
-"position": "C",
-"jersey": "00",
-"headshot": ""
-},
-{
 "id": "4431941",
 "name": "RayJ Dennis",
 "dob": "2001-03-30",
@@ -2124,7 +1858,7 @@
 "New York Knicks"
 ],
 "position": "C",
-"jersey": "",
+"jersey": "35",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png"
 },
 {
@@ -2198,20 +1932,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png"
 },
 {
-"id": "4431775",
-"name": "Seth Lundy",
-"dob": "2000-04-02",
-"month": 4,
-"day": 2,
-"year": 2000,
-"teams": [
-"Dallas Mavericks"
-],
-"position": "G",
-"jersey": "5",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431775.png"
-},
-{
 "id": "5081727",
 "name": "Sidy Cissoko",
 "dob": "2004-04-02",
@@ -2224,20 +1944,6 @@
 "position": "G",
 "jersey": "91",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png"
-},
-{
-"id": "4702784",
-"name": "J'Vonne Hadley",
-"dob": "2002-04-03",
-"month": 4,
-"day": 3,
-"year": 2002,
-"teams": [
-"Miami Heat"
-],
-"position": "F",
-"jersey": "",
-"headshot": ""
 },
 {
 "id": "4278077",
@@ -2266,20 +1972,6 @@
 "position": "G",
 "jersey": "0",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5101761.png"
-},
-{
-"id": "4898238",
-"name": "John Poulakidas",
-"dob": "2003-04-04",
-"month": 4,
-"day": 4,
-"year": 2003,
-"teams": [
-"Dallas Mavericks"
-],
-"position": "G",
-"jersey": "1",
-"headshot": ""
 },
 {
 "id": "4433083",
@@ -2363,7 +2055,7 @@
 ],
 "position": "C",
 "jersey": "20",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105817.png"
 },
 {
 "id": "3134916",
@@ -2389,7 +2081,7 @@
 "teams": [
 "New Orleans Pelicans"
 ],
-"position": "G",
+"position": "F",
 "jersey": "41",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png"
 },
@@ -2447,7 +2139,7 @@
 ],
 "position": "F",
 "jersey": "35",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5231919.png"
 },
 {
 "id": "4397251",
@@ -2573,7 +2265,7 @@
 ],
 "position": "G",
 "jersey": "18",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684269.png"
 },
 {
 "id": "4897943",
@@ -2583,10 +2275,10 @@
 "day": 19,
 "year": 2001,
 "teams": [
-"Los Angeles Lakers"
+"New York Knicks"
 ],
 "position": "F",
-"jersey": "4",
+"jersey": "99",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png"
 },
 {
@@ -2646,20 +2338,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105832.png"
 },
 {
-"id": "4397018",
-"name": "Ochai Agbaji",
-"dob": "2000-04-20",
-"month": 4,
-"day": 20,
-"year": 2000,
-"teams": [
-"New York Knicks"
-],
-"position": "G",
-"jersey": "30",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397018.png"
-},
-{
 "id": "5106262",
 "name": "Zuby Ejiofor",
 "dob": "2004-04-20",
@@ -2716,20 +2394,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593043.png"
 },
 {
-"id": "4909710",
-"name": "Phillip Wheeler",
-"dob": "2002-04-23",
-"month": 4,
-"day": 23,
-"year": 2002,
-"teams": [
-"Phoenix Suns"
-],
-"position": "F",
-"jersey": "",
-"headshot": ""
-},
-{
 "id": "5160992",
 "name": "Alex Sarr",
 "dob": "2005-04-26",
@@ -2758,20 +2422,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3150844.png"
 },
 {
-"id": "4592965",
-"name": "Tristen Newton",
-"dob": "2001-04-26",
-"month": 4,
-"day": 26,
-"year": 2001,
-"teams": [
-"Sacramento Kings"
-],
-"position": "G",
-"jersey": "00",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592965.png"
-},
-{
 "id": "4683750",
 "name": "Jordan Hawkins",
 "dob": "2002-04-29",
@@ -2779,10 +2429,10 @@
 "day": 29,
 "year": 2002,
 "teams": [
-"Memphis Grizzlies"
+"Chicago Bulls"
 ],
 "position": "G",
-"jersey": "19",
+"jersey": "15",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683750.png"
 },
 {
@@ -2798,20 +2448,6 @@
 "position": "F",
 "jersey": "51",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5289900.png"
-},
-{
-"id": "4712902",
-"name": "Cameron Corhen",
-"dob": "2004-05-01",
-"month": 5,
-"day": 1,
-"year": 2004,
-"teams": [
-"Atlanta Hawks"
-],
-"position": "F",
-"jersey": "",
-"headshot": ""
 },
 {
 "id": "4433255",
@@ -2842,20 +2478,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5281370.png"
 },
 {
-"id": "4897471",
-"name": "Saint Thomas",
-"dob": "2003-05-01",
-"month": 5,
-"day": 1,
-"year": 2003,
-"teams": [
-"Philadelphia 76ers"
-],
-"position": "F",
-"jersey": "19",
-"headshot": ""
-},
-{
 "id": "5106040",
 "name": "Tobi Lawal",
 "dob": "2003-05-01",
@@ -2868,20 +2490,6 @@
 "position": "F",
 "jersey": "33",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106040.png"
-},
-{
-"id": "4898237",
-"name": "Bez Mbeng",
-"dob": "2003-05-02",
-"month": 5,
-"day": 2,
-"year": 2003,
-"teams": [
-"Miami Heat"
-],
-"position": "G",
-"jersey": "",
-"headshot": ""
 },
 {
 "id": "4251",
@@ -2912,20 +2520,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433268.png"
 },
 {
-"id": "5159895",
-"name": "Yuki Kawamura",
-"dob": "2001-05-02",
-"month": 5,
-"day": 2,
-"year": 2001,
-"teams": [
-"LA Clippers"
-],
-"position": "G",
-"jersey": "17",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5159895.png"
-},
-{
 "id": "3155942",
 "name": "Domantas Sabonis",
 "dob": "1996-05-03",
@@ -2952,34 +2546,6 @@
 "position": "F",
 "jersey": "8",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png"
-},
-{
-"id": "4397140",
-"name": "Kevin Porter Jr.",
-"dob": "2000-05-04",
-"month": 5,
-"day": 4,
-"year": 2000,
-"teams": [
-"Milwaukee Bucks"
-],
-"position": "G",
-"jersey": "7",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png"
-},
-{
-"id": "5170949",
-"name": "Alex Toohey",
-"dob": "2004-05-05",
-"month": 5,
-"day": 5,
-"year": 2004,
-"teams": [
-"Golden State Warriors"
-],
-"position": "F",
-"jersey": "22",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5170949.png"
 },
 {
 "id": "5107173",
@@ -3024,20 +2590,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5060631.png"
 },
 {
-"id": "4397134",
-"name": "Cole Swider",
-"dob": "1999-05-08",
-"month": 5,
-"day": 8,
-"year": 1999,
-"teams": [
-"Los Angeles Lakers"
-],
-"position": "F",
-"jersey": "41",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397134.png"
-},
-{
 "id": "4397014",
 "name": "Quentin Grimes",
 "dob": "2000-05-08",
@@ -3064,6 +2616,20 @@
 "position": "F",
 "jersey": "33",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png"
+},
+{
+"id": "4596528",
+"name": "Lawson Lovering",
+"dob": "2003-05-09",
+"month": 5,
+"day": 9,
+"year": 2003,
+"teams": [
+"Los Angeles Lakers"
+],
+"position": "C",
+"jersey": "",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4596528.png"
 },
 {
 "id": "4431893",
@@ -3106,34 +2672,6 @@
 "position": "G",
 "jersey": "5",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3135046.png"
-},
-{
-"id": "5176420",
-"name": "Hayden Gray",
-"dob": "2003-05-11",
-"month": 5,
-"day": 11,
-"year": 2003,
-"teams": [
-"Boston Celtics"
-],
-"position": "G",
-"jersey": "44",
-"headshot": ""
-},
-{
-"id": "4565201",
-"name": "Malaki Branham",
-"dob": "2003-05-12",
-"month": 5,
-"day": 12,
-"year": 2003,
-"teams": [
-"Orlando Magic"
-],
-"position": "F",
-"jersey": "12",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4565201.png"
 },
 {
 "id": "4277919",
@@ -3234,34 +2772,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png"
 },
 {
-"id": "4278729",
-"name": "Jarkel Joiner",
-"dob": "1999-05-20",
-"month": 5,
-"day": 20,
-"year": 1999,
-"teams": [
-"Charlotte Hornets"
-],
-"position": "G",
-"jersey": "20",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278729.png"
-},
-{
-"id": "4610139",
-"name": "Jeremy Sochan",
-"dob": "2003-05-20",
-"month": 5,
-"day": 20,
-"year": 2003,
-"teams": [
-"Portland Trail Blazers"
-],
-"position": "F",
-"jersey": "4",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4610139.png"
-},
-{
 "id": "4431772",
 "name": "Myron Gardner",
 "dob": "2001-05-21",
@@ -3330,6 +2840,20 @@
 "position": "C",
 "jersey": "11",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png"
+},
+{
+"id": "5176517",
+"name": "Michael Ajayi",
+"dob": "2003-05-23",
+"month": 5,
+"day": 23,
+"year": 2003,
+"teams": [
+"Charlotte Hornets"
+],
+"position": "F",
+"jersey": "10",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5176517.png"
 },
 {
 "id": "4278580",
@@ -3553,7 +3077,7 @@
 ],
 "position": "G",
 "jersey": "22",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898010.png"
 },
 {
 "id": "4432586",
@@ -3566,22 +3090,8 @@
 "Toronto Raptors"
 ],
 "position": "C",
-"jersey": "",
-"headshot": ""
-},
-{
-"id": "4277923",
-"name": "Zhaire Smith",
-"dob": "1999-06-04",
-"month": 6,
-"day": 4,
-"year": 1999,
-"teams": [
-"Oklahoma City Thunder"
-],
-"position": "G",
-"jersey": "40",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277923.png"
+"jersey": "12",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png"
 },
 {
 "id": "2583632",
@@ -3762,7 +3272,7 @@
 "Miami Heat"
 ],
 "position": "G",
-"jersey": "",
+"jersey": "4",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png"
 },
 {
@@ -3836,20 +3346,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png"
 },
 {
-"id": "4432872",
-"name": "Emanuel Miller",
-"dob": "2000-06-19",
-"month": 6,
-"day": 19,
-"year": 2000,
-"teams": [
-"Denver Nuggets"
-],
-"position": "F",
-"jersey": "8",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432872.png"
-},
-{
 "id": "4277956",
 "name": "Jordan Poole",
 "dob": "1999-06-19",
@@ -3890,34 +3386,6 @@
 "position": "F",
 "jersey": "31",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174655.png"
-},
-{
-"id": "4431778",
-"name": "Christian Koloko",
-"dob": "2000-06-20",
-"month": 6,
-"day": 20,
-"year": 2000,
-"teams": [
-"New Orleans Pelicans"
-],
-"position": "C",
-"jersey": "35",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431778.png"
-},
-{
-"id": "5106270",
-"name": "Otega Oweh",
-"dob": "2003-06-21",
-"month": 6,
-"day": 21,
-"year": 2003,
-"teams": [
-"Oklahoma City Thunder"
-],
-"position": "G",
-"jersey": "13",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106270.png"
 },
 {
 "id": "4997536",
@@ -4113,7 +3581,7 @@
 ],
 "position": "F",
 "jersey": "11",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065813.png"
 },
 {
 "id": "4432823",
@@ -4141,7 +3609,7 @@
 ],
 "position": "G",
 "jersey": "21",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105800.png"
 },
 {
 "id": "4592479",
@@ -4211,7 +3679,7 @@
 ],
 "position": "F",
 "jersey": "13",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png"
 },
 {
 "id": "4585618",
@@ -4224,7 +3692,7 @@
 "Atlanta Hawks"
 ],
 "position": "G",
-"jersey": "51",
+"jersey": "00",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4585618.png"
 },
 {
@@ -4239,7 +3707,7 @@
 ],
 "position": "F",
 "jersey": "31",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5114350.png"
 },
 {
 "id": "3078576",
@@ -4310,20 +3778,6 @@
 "position": "G",
 "jersey": "61",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592714.png"
-},
-{
-"id": "4592843",
-"name": "Brice Williams",
-"dob": "2001-07-05",
-"month": 7,
-"day": 5,
-"year": 2001,
-"teams": [
-"Detroit Pistons"
-],
-"position": "F",
-"jersey": "25",
-"headshot": ""
 },
 {
 "id": "4868423",
@@ -4410,20 +3864,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png"
 },
 {
-"id": "4593049",
-"name": "Orlando Robinson",
-"dob": "2000-07-10",
-"month": 7,
-"day": 10,
-"year": 2000,
-"teams": [
-"Chicago Bulls"
-],
-"position": "C",
-"jersey": "00",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593049.png"
-},
-{
 "id": "5105977",
 "name": "Rasheer Fleming",
 "dob": "2004-07-10",
@@ -4491,7 +3931,7 @@
 ],
 "position": "F",
 "jersey": "23",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5214989.png"
 },
 {
 "id": "4433159",
@@ -4501,10 +3941,10 @@
 "day": 12,
 "year": 2002,
 "teams": [
-"Golden State Warriors"
+"Oklahoma City Thunder"
 ],
 "position": "G",
-"jersey": "21",
+"jersey": "",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433159.png"
 },
 {
@@ -4648,20 +4088,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433076.png"
 },
 {
-"id": "4432189",
-"name": "Dain Dainja",
-"dob": "2002-07-16",
-"month": 7,
-"day": 16,
-"year": 2002,
-"teams": [
-"Brooklyn Nets"
-],
-"position": "F",
-"jersey": "42",
-"headshot": ""
-},
-{
 "id": "4432185",
 "name": "Micah Peavy",
 "dob": "2001-07-16",
@@ -4669,10 +4095,10 @@
 "day": 16,
 "year": 2001,
 "teams": [
-"Memphis Grizzlies"
+"Oklahoma City Thunder"
 ],
 "position": "G",
-"jersey": "7",
+"jersey": "",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png"
 },
 {
@@ -4746,20 +4172,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907387.png"
 },
 {
-"id": "2531367",
-"name": "Dwight Powell",
-"dob": "1991-07-20",
-"month": 7,
-"day": 20,
-"year": 1991,
-"teams": [
-"Dallas Mavericks"
-],
-"position": "F",
-"jersey": "7",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2531367.png"
-},
-{
 "id": "4348700",
 "name": "Goga Bitadze",
 "dob": "1999-07-20",
@@ -4826,7 +4238,7 @@
 "Washington Wizards"
 ],
 "position": "C",
-"jersey": "6",
+"jersey": "8",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png"
 },
 {
@@ -4910,7 +4322,7 @@
 "Indiana Pacers"
 ],
 "position": "G",
-"jersey": "18",
+"jersey": "3",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105854.png"
 },
 {
@@ -4982,34 +4394,6 @@
 "position": "F",
 "jersey": "22",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149115.png"
-},
-{
-"id": "4592699",
-"name": "Enrique Freeman",
-"dob": "2000-07-29",
-"month": 7,
-"day": 29,
-"year": 2000,
-"teams": [
-"Minnesota Timberwolves"
-],
-"position": "F",
-"jersey": "25",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592699.png"
-},
-{
-"id": "5106674",
-"name": "Peter Suder",
-"dob": "2003-07-29",
-"month": 7,
-"day": 29,
-"year": 2003,
-"teams": [
-"Chicago Bulls"
-],
-"position": "G",
-"jersey": "15",
-"headshot": ""
 },
 {
 "id": "4432446",
@@ -5106,8 +4490,8 @@
 "Golden State Warriors"
 ],
 "position": "F",
-"jersey": "",
-"headshot": ""
+"jersey": "45",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703396.png"
 },
 {
 "id": "5061575",
@@ -5180,20 +4564,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png"
 },
 {
-"id": "4592444",
-"name": "Jameer Nelson Jr.",
-"dob": "2001-08-07",
-"month": 8,
-"day": 7,
-"year": 2001,
-"teams": [
-"Philadelphia 76ers"
-],
-"position": "G",
-"jersey": "14",
-"headshot": ""
-},
-{
 "id": "6585",
 "name": "Andre Drummond",
 "dob": "1993-08-10",
@@ -5250,34 +4620,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png"
 },
 {
-"id": "4278075",
-"name": "Kevin Knox II",
-"dob": "1999-08-11",
-"month": 8,
-"day": 11,
-"year": 1999,
-"teams": [
-"Orlando Magic"
-],
-"position": "F",
-"jersey": "24",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278075.png"
-},
-{
-"id": "4702099",
-"name": "Zack Austin",
-"dob": "2001-08-11",
-"month": 8,
-"day": 11,
-"year": 2001,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "F",
-"jersey": "55",
-"headshot": ""
-},
-{
 "id": "6609",
 "name": "Khris Middleton",
 "dob": "1991-08-12",
@@ -5304,20 +4646,6 @@
 "position": "G",
 "jersey": "19",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png"
-},
-{
-"id": "4065670",
-"name": "Bruce Brown",
-"dob": "1996-08-15",
-"month": 8,
-"day": 15,
-"year": 1996,
-"teams": [
-"New York Knicks"
-],
-"position": "G",
-"jersey": "",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065670.png"
 },
 {
 "id": "4433607",
@@ -5474,20 +4802,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png"
 },
 {
-"id": "4701845",
-"name": "Kadary Richmond",
-"dob": "2001-08-25",
-"month": 8,
-"day": 25,
-"year": 2001,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "G",
-"jersey": "16",
-"headshot": ""
-},
-{
 "id": "3992",
 "name": "James Harden",
 "dob": "1989-08-26",
@@ -5516,20 +4830,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png"
 },
 {
-"id": "4277880",
-"name": "Malik Williams",
-"dob": "1998-08-26",
-"month": 8,
-"day": 26,
-"year": 1998,
-"teams": [
-"San Antonio Spurs"
-],
-"position": "C",
-"jersey": "35",
-"headshot": ""
-},
-{
 "id": "4396971",
 "name": "Naz Reid",
 "dob": "1999-08-26",
@@ -5556,20 +4856,6 @@
 "position": "F",
 "jersey": "44",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png"
-},
-{
-"id": "4432645",
-"name": "Trevor Keels",
-"dob": "2003-08-26",
-"month": 8,
-"day": 26,
-"year": 2003,
-"teams": [
-"Washington Wizards"
-],
-"position": "G",
-"jersey": "13",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432645.png"
 },
 {
 "id": "4566434",
@@ -5607,10 +4893,10 @@
 "day": 28,
 "year": 2001,
 "teams": [
-"Minnesota Timberwolves"
+"Cleveland Cavaliers"
 ],
-"position": "F",
-"jersey": "",
+"position": "C",
+"jersey": "15",
 "headshot": ""
 },
 {
@@ -5656,20 +4942,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png"
 },
 {
-"id": "5105853",
-"name": "Fletcher Loyer",
-"dob": "2003-09-01",
-"month": 9,
-"day": 1,
-"year": 2003,
-"teams": [
-"LA Clippers"
-],
-"position": "G",
-"jersey": "26",
-"headshot": ""
-},
-{
 "id": "4065663",
 "name": "Josh Okogie",
 "dob": "1998-09-01",
@@ -5695,7 +4967,7 @@
 ],
 "position": "G",
 "jersey": "25",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683860.png"
 },
 {
 "id": "3913176",
@@ -5764,7 +5036,7 @@
 "Miami Heat"
 ],
 "position": "G",
-"jersey": "45",
+"jersey": "2",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png"
 },
 {
@@ -5845,10 +5117,10 @@
 "day": 9,
 "year": 2000,
 "teams": [
-"Minnesota Timberwolves"
+"Phoenix Suns"
 ],
 "position": "F",
-"jersey": "17",
+"jersey": "2",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431695.png"
 },
 {
@@ -5922,20 +5194,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png"
 },
 {
-"id": "5105837",
-"name": "Bruce Thornton",
-"dob": "2003-09-14",
-"month": 9,
-"day": 14,
-"year": 2003,
-"teams": [
-"Houston Rockets"
-],
-"position": "G",
-"jersey": "2",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105837.png"
-},
-{
 "id": "4432737",
 "name": "Jaden Bradley",
 "dob": "2003-09-14",
@@ -5946,7 +5204,7 @@
 "Toronto Raptors"
 ],
 "position": "G",
-"jersey": "",
+"jersey": "8",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432737.png"
 },
 {
@@ -6062,20 +5320,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
 },
 {
-"id": "4432646",
-"name": "Kennedy Chandler",
-"dob": "2002-09-16",
-"month": 9,
-"day": 16,
-"year": 2002,
-"teams": [
-"Phoenix Suns"
-],
-"position": "G",
-"jersey": "2",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432646.png"
-},
-{
 "id": "5082206",
 "name": "Brayden Burries",
 "dob": "2005-09-18",
@@ -6167,7 +5411,7 @@
 "day": 21,
 "year": 2003,
 "teams": [
-"New Orleans Pelicans"
+"Utah Jazz"
 ],
 "position": "G",
 "jersey": "4",
@@ -6186,20 +5430,6 @@
 "position": "G",
 "jersey": "8",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432107.png"
-},
-{
-"id": "5177362",
-"name": "Riley Minix",
-"dob": "2000-09-22",
-"month": 9,
-"day": 22,
-"year": 2000,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "F",
-"jersey": "12",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5177362.png"
 },
 {
 "id": "3908845",
@@ -6270,20 +5500,6 @@
 "position": "G",
 "jersey": "55",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png"
-},
-{
-"id": "4685802",
-"name": "Robert McCray V",
-"dob": "2002-09-26",
-"month": 9,
-"day": 26,
-"year": 2002,
-"teams": [
-"Oklahoma City Thunder"
-],
-"position": "G",
-"jersey": "16",
-"headshot": ""
 },
 {
 "id": "4397475",
@@ -6426,20 +5642,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106283.png"
 },
 {
-"id": "4576085",
-"name": "JD Davison",
-"dob": "2002-10-03",
-"month": 10,
-"day": 3,
-"year": 2002,
-"teams": [
-"Orlando Magic"
-],
-"position": "G",
-"jersey": "20",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4576085.png"
-},
-{
 "id": "4065654",
 "name": "Jonathan Isaac",
 "dob": "1997-10-03",
@@ -6452,20 +5654,6 @@
 "position": "F",
 "jersey": "1",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065654.png"
-},
-{
-"id": "4898369",
-"name": "Curtis Jones",
-"dob": "2001-10-04",
-"month": 10,
-"day": 4,
-"year": 2001,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "G",
-"jersey": "14",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4898369.png"
 },
 {
 "id": "4873201",
@@ -6615,11 +5803,11 @@
 "day": 10,
 "year": 2002,
 "teams": [
-"Houston Rockets"
+"Sacramento Kings"
 ],
 "position": "G",
-"jersey": "0",
-"headshot": ""
+"jersey": "3",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4709131.png"
 },
 {
 "id": "4395723",
@@ -6690,20 +5878,6 @@
 "position": "G",
 "jersey": "0",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png"
-},
-{
-"id": "4433622",
-"name": "Chris Livingston",
-"dob": "2003-10-15",
-"month": 10,
-"day": 15,
-"year": 2003,
-"teams": [
-"Washington Wizards"
-],
-"position": "F",
-"jersey": "24",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433622.png"
 },
 {
 "id": "3134908",
@@ -6802,20 +5976,6 @@
 "position": "C",
 "jersey": "00",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277922.png"
-},
-{
-"id": "4433176",
-"name": "RJ Davis",
-"dob": "2001-10-21",
-"month": 10,
-"day": 21,
-"year": 2001,
-"teams": [
-"San Antonio Spurs"
-],
-"position": "G",
-"jersey": "14",
-"headshot": ""
 },
 {
 "id": "4398390",
@@ -6944,20 +6104,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136777.png"
 },
 {
-"id": "4702159",
-"name": "Dillon Jones",
-"dob": "2001-10-29",
-"month": 10,
-"day": 29,
-"year": 2001,
-"teams": [
-"Philadelphia 76ers"
-],
-"position": "F",
-"jersey": "35",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702159.png"
-},
-{
 "id": "5107897",
 "name": "Jonathan Mogbo",
 "dob": "2001-10-29",
@@ -6970,20 +6116,6 @@
 "position": "F",
 "jersey": "22",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107897.png"
-},
-{
-"id": "4279143",
-"name": "Tyreke Key",
-"dob": "1998-10-29",
-"month": 10,
-"day": 29,
-"year": 1998,
-"teams": [
-"Toronto Raptors"
-],
-"position": "G",
-"jersey": "",
-"headshot": ""
 },
 {
 "id": "5105839",
@@ -7042,20 +6174,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
 },
 {
-"id": "4593815",
-"name": "Rashaun Agee",
-"dob": "2000-11-02",
-"month": 11,
-"day": 2,
-"year": 2000,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "F",
-"jersey": "19",
-"headshot": ""
-},
-{
 "id": "4592691",
 "name": "Jake LaRavia",
 "dob": "2001-11-03",
@@ -7098,20 +6216,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png"
 },
 {
-"id": "4398257",
-"name": "Jake Stephens",
-"dob": "1999-11-05",
-"month": 11,
-"day": 5,
-"year": 1999,
-"teams": [
-"Milwaukee Bucks"
-],
-"position": "C",
-"jersey": "88",
-"headshot": ""
-},
-{
 "id": "5105553",
 "name": "Julian Phillips",
 "dob": "2003-11-05",
@@ -7152,20 +6256,6 @@
 "position": "C",
 "jersey": "20",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png"
-},
-{
-"id": "4591259",
-"name": "Koby Brea",
-"dob": "2002-11-06",
-"month": 11,
-"day": 6,
-"year": 2002,
-"teams": [
-"Phoenix Suns"
-],
-"position": "G",
-"jersey": "14",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4591259.png"
 },
 {
 "id": "4683692",
@@ -7222,20 +6312,6 @@
 "position": "G",
 "jersey": "3",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png"
-},
-{
-"id": "4397689",
-"name": "Drew Peterson",
-"dob": "1999-11-09",
-"month": 11,
-"day": 9,
-"year": 1999,
-"teams": [
-"Chicago Bulls"
-],
-"position": "F",
-"jersey": "21",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397689.png"
 },
 {
 "id": "4712863",
@@ -7336,20 +6412,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432573.png"
 },
 {
-"id": "4432190",
-"name": "Andre Jackson Jr.",
-"dob": "2001-11-13",
-"month": 11,
-"day": 13,
-"year": 2001,
-"teams": [
-"Toronto Raptors"
-],
-"position": "G",
-"jersey": "44",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432190.png"
-},
-{
 "id": "3136195",
 "name": "Karl-Anthony Towns",
 "dob": "1995-11-15",
@@ -7406,34 +6468,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png"
 },
 {
-"id": "4431720",
-"name": "Lester Quinones",
-"dob": "2000-11-16",
-"month": 11,
-"day": 16,
-"year": 2000,
-"teams": [
-"Miami Heat"
-],
-"position": "G",
-"jersey": "",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431720.png"
-},
-{
-"id": "4897504",
-"name": "Wyatt Fricks",
-"dob": "2002-11-17",
-"month": 11,
-"day": 17,
-"year": 2002,
-"teams": [
-"Charlotte Hornets"
-],
-"position": "F",
-"jersey": "23",
-"headshot": ""
-},
-{
 "id": "4433621",
 "name": "Jalen Duren",
 "dob": "2003-11-18",
@@ -7460,20 +6494,6 @@
 "position": "F",
 "jersey": "12",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png"
-},
-{
-"id": "4592686",
-"name": "Antonio Reeves",
-"dob": "2000-11-20",
-"month": 11,
-"day": 20,
-"year": 2000,
-"teams": [
-"Minnesota Timberwolves"
-],
-"position": "G",
-"jersey": "12",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592686.png"
 },
 {
 "id": "4895758",
@@ -7700,34 +6720,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432827.png"
 },
 {
-"id": "4432162",
-"name": "Brandon Boston Jr.",
-"dob": "2001-11-28",
-"month": 11,
-"day": 28,
-"year": 2001,
-"teams": [
-"Chicago Bulls"
-],
-"position": "G",
-"jersey": "13",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432162.png"
-},
-{
-"id": "4395623",
-"name": "Trey Jemison III",
-"dob": "1999-11-28",
-"month": 11,
-"day": 28,
-"year": 1999,
-"teams": [
-"Toronto Raptors"
-],
-"position": "C",
-"jersey": "50",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395623.png"
-},
-{
 "id": "3064514",
 "name": "Julius Randle",
 "dob": "1994-11-29",
@@ -7782,20 +6774,6 @@
 "position": "G",
 "jersey": "14",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5170947.png"
-},
-{
-"id": "4397654",
-"name": "Adam Flagler",
-"dob": "1999-12-01",
-"month": 12,
-"day": 1,
-"year": 1999,
-"teams": [
-"Sacramento Kings"
-],
-"position": "G",
-"jersey": "20",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397654.png"
 },
 {
 "id": "3134903",
@@ -7854,20 +6832,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png"
 },
 {
-"id": "4432588",
-"name": "John Butler Jr.",
-"dob": "2002-12-04",
-"month": 12,
-"day": 4,
-"year": 2002,
-"teams": [
-"Milwaukee Bucks"
-],
-"position": "F",
-"jersey": "27",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432588.png"
-},
-{
 "id": "5279129",
 "name": "Sergio de Larrea",
 "dob": "2005-12-04",
@@ -7879,7 +6843,7 @@
 ],
 "position": "F",
 "jersey": "55",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279129.png"
 },
 {
 "id": "4602025",
@@ -7935,7 +6899,7 @@
 ],
 "position": "G",
 "jersey": "18",
-"headshot": ""
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png"
 },
 {
 "id": "5157066",
@@ -7950,20 +6914,6 @@
 "position": "G",
 "jersey": "12",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5157066.png"
-},
-{
-"id": "4837238",
-"name": "Tucker DeVries",
-"dob": "2002-12-07",
-"month": 12,
-"day": 7,
-"year": 2002,
-"teams": [
-"Boston Celtics"
-],
-"position": "F",
-"jersey": "26",
-"headshot": ""
 },
 {
 "id": "4065804",
@@ -7994,20 +6944,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702972.png"
 },
 {
-"id": "4291678",
-"name": "Haywood Highsmith",
-"dob": "1996-12-09",
-"month": 12,
-"day": 9,
-"year": 1996,
-"teams": [
-"Phoenix Suns"
-],
-"position": "F",
-"jersey": "19",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4291678.png"
-},
-{
 "id": "3133603",
 "name": "Kelly Oubre Jr.",
 "dob": "1995-12-09",
@@ -8034,34 +6970,6 @@
 "position": "F",
 "jersey": "0",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3899664.png"
-},
-{
-"id": "4432976",
-"name": "Coleman Hawkins",
-"dob": "2001-12-10",
-"month": 12,
-"day": 10,
-"year": 2001,
-"teams": [
-"Denver Nuggets"
-],
-"position": "F",
-"jersey": "43",
-"headshot": ""
-},
-{
-"id": "4684682",
-"name": "Jonas Aidoo",
-"dob": "2002-12-10",
-"month": 12,
-"day": 10,
-"year": 2002,
-"teams": [
-"Utah Jazz"
-],
-"position": "C",
-"jersey": "13",
-"headshot": ""
 },
 {
 "id": "5164559",
@@ -8116,8 +7024,8 @@
 "Miami Heat"
 ],
 "position": "G",
-"jersey": "",
-"headshot": ""
+"jersey": "24",
+"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4837356.png"
 },
 {
 "id": "5174563",
@@ -8132,20 +7040,6 @@
 "position": "F",
 "jersey": "18",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
-},
-{
-"id": "4277890",
-"name": "Lonnie Walker IV",
-"dob": "1998-12-14",
-"month": 12,
-"day": 14,
-"year": 1998,
-"teams": [
-"Denver Nuggets"
-],
-"position": "G",
-"jersey": "4",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277890.png"
 },
 {
 "id": "4433174",
@@ -8200,7 +7094,7 @@
 "Chicago Bulls"
 ],
 "position": "G",
-"jersey": "",
+"jersey": "7",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png"
 },
 {
@@ -8274,20 +7168,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png"
 },
 {
-"id": "5106268",
-"name": "Nae'Qwan Tomlin",
-"dob": "2000-12-19",
-"month": 12,
-"day": 19,
-"year": 2000,
-"teams": [
-"Cleveland Cavaliers"
-],
-"position": "F",
-"jersey": "35",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106268.png"
-},
-{
 "id": "4066259",
 "name": "De'Aaron Fox",
 "dob": "1997-12-20",
@@ -8300,20 +7180,6 @@
 "position": "G",
 "jersey": "4",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png"
-},
-{
-"id": "3155937",
-"name": "Jon Elmore",
-"dob": "1995-12-20",
-"month": 12,
-"day": 20,
-"year": 1995,
-"teams": [
-"San Antonio Spurs"
-],
-"position": "G",
-"jersey": "33",
-"headshot": ""
 },
 {
 "id": "5041939",
@@ -8372,34 +7238,6 @@
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702656.png"
 },
 {
-"id": "4396963",
-"name": "Blake Hinson",
-"dob": "1999-12-26",
-"month": 12,
-"day": 26,
-"year": 1999,
-"teams": [
-"Utah Jazz"
-],
-"position": "F",
-"jersey": "25",
-"headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396963.png"
-},
-{
-"id": "5106272",
-"name": "Milos Uzan",
-"dob": "2002-12-26",
-"month": 12,
-"day": 26,
-"year": 2002,
-"teams": [
-"Boston Celtics"
-],
-"position": "G",
-"jersey": "29",
-"headshot": ""
-},
-{
 "id": "4869780",
 "name": "Derik Queen",
 "dob": "2004-12-27",
@@ -8426,20 +7264,6 @@
 "position": "C",
 "jersey": "52",
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277951.png"
-},
-{
-"id": "4395667",
-"name": "Dane Goodwin",
-"dob": "1999-12-28",
-"month": 12,
-"day": 28,
-"year": 1999,
-"teams": [
-"Denver Nuggets"
-],
-"position": "G",
-"jersey": "20",
-"headshot": ""
 },
 {
 "id": "4066993",
